@@ -2674,7 +2674,6 @@
     <string name="canvas_cache">Mezipaměť plátna</string>
     <string name="metroeq_preset_v_shape">Do V</string>
     <string name="metroeq_peak_reduction">Omezení špiček: %1$s dB</string>
-    <string name="desktop_omarchy_unsupported">Metrolist nefunguje v systému Omarchy. Použijte jinou distribuci Linuxu, Windows 10 nebo novější, nebo macOS.</string>
     <string name="chip_content_description">%1$s, štítek</string>
     <string name="global_lyrics_offset">Globální posun textů skladeb</string>
     <string name="global_lyrics_offset_description">Tento posun se použije u všech skladeb navíc k úpravě u jednotlivých skladeb. Kladné hodnoty zobrazí text dříve. Záporné hodnoty jej zobrazí později.</string>

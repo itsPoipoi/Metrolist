@@ -2614,7 +2614,6 @@
     <string name="listen_together_custom_server_name">Servidor personalizado</string>
     <string name="listen_together_custom_server_maintainer">Usuario</string>
     <string name="desktop_tray_toggle_on_click_desc_mac">Al hacer clic con el botón derecho del ratón en el ícono de la bandeja, se abrirá o se cerrará la ventana de Metrolist</string>
-    <string name="desktop_omarchy_unsupported">Metrolist no funciona en Omarchy. Usa otra distribución de Linux, Windows 10 o una versión posterior, o macOS.</string>
     <string name="learn_more">Más información</string>
     <string name="view_artists">Ver artistas</string>
     <string name="app_icon_metromallow">Metromallow</string>

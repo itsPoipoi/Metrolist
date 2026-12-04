@@ -2362,7 +2362,6 @@
     <string name="metroeq_preset_bass">Tăng âm trầm</string>
     <string name="metroeq_presets">Cấu hình sẵn</string>
     <string name="download_error_incomplete">YouTube không cung cấp đầy đủ tệp âm thanh. Hãy thử lại sau hoặc dùng mạng khác.</string>
-    <string name="desktop_omarchy_unsupported">Metrolist không chạy trên Omarchy. Hãy dùng bản phân phối Linux khác, Windows 10 trở lên hoặc macOS.</string>
     <string name="learn_more">Tìm hiểu thêm</string>
     <string name="chip_content_description">%1$s, chip</string>
     <string name="global_lyrics_offset">Độ lệch lời bài hát toàn cục</string>

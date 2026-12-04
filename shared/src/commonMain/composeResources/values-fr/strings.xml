@@ -2663,7 +2663,6 @@
     <string name="sync_playlist">Synchroniser la playlist</string>
     <string name="spotify_import_create_new_local_playlist">Créer une nouvelle playlist locale</string>
     <string name="window_title_now_playing">%1$s • %2$s</string>
-    <string name="desktop_omarchy_unsupported">Metrolist ne fonctionne pas sur Omarchy. Essayez avec une autre distribution Linux, Windows 10 et 11, ou macOS.</string>
     <string name="slider_standard_buffered">Standard avec chargement</string>
     <string name="song_share_link">Type de liens</string>
     <string name="upload_date">Date de mise en ligne</string>

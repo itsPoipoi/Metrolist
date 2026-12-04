@@ -2529,7 +2529,6 @@
     <string name="density_massive">Kocaman (%200)</string>
     <string name="density_huge">Devasa (175%)</string>
     <string name="density_extra_large">Çok Büyük (150%)</string>
-    <string name="desktop_omarchy_unsupported">Metrolist, Omarchy üzerinde çalışmaz. Başka bir Linux dağıtımı, Windows 10 veya üzeri ya da macOS kullanın.</string>
     <string name="learn_more">Daha fazla bilgi edin</string>
     <string name="settings_library_grid_columns">Kütüphane ızgarası sütunları</string>
     <string name="youtube_sync_failed">YouTube Music ile senkronizasyon sağlanamadı. Bağlantınızı kontrol edin veya yeniden oturum açın.</string>

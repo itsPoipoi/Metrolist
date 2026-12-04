@@ -2601,7 +2601,6 @@
     <string name="spotify_import_create_new_local_playlist">Crea una nuova playlist locale</string>
     <string name="updates_nightly_builds_desc">Ricevi una nuova versione a ogni cambiamento. Le versioni nightly potrebbero essere instabili.</string>
     <string name="window_title_now_playing">%1$s • %2$s</string>
-    <string name="desktop_omarchy_unsupported">Metrolist non supporta Omarchy. Usa un'altra distribuzione Linux, Windows 10 o versioni successive, oppure macOS.</string>
     <string name="listen_together_custom_server_maintainer">Utente</string>
     <string name="listen_together_location_poland">Polonia</string>
     <string name="updates_nightly_builds">Versioni nightly</string>

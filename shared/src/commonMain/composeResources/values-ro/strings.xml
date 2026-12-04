@@ -2797,7 +2797,6 @@
     <string name="app_icon_zenith_dark">Zentih întunecat</string>
     <string name="app_icon_zenith_light">Zenith luminos</string>
     <string name="learn_more">Află mai multe</string>
-    <string name="desktop_omarchy_unsupported">Metrolist nu rulează pe Omarchy. Folosește o altă distribuție Linux, Windows 10 sau mai recent sau macOS.</string>
     <string name="clipboard_copy_failed">Nu s-a putut copia în clipboard</string>
     <string name="external_activity_unavailable">Nicio aplicație disponibilă nu poate face această acțiune sau accesul a fost refuzat.</string>
     <string name="theme_palette_dynamic">Dinamică</string>
